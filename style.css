@@ -1,0 +1,91 @@
+body {
+  font-family: 'Open Sans', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #FAFAFA;
+  color: #1C1C1C;
+}
+header {
+  background: #1C1C1C;
+  color: #fff;
+  padding: 1em;
+}
+.logo {
+  display: inline-block;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.5em;
+  color: #C0A060;
+}
+.nav-links {
+  list-style: none;
+  display: inline-block;
+  float: right;
+}
+.nav-links li {
+  display: inline;
+  margin-left: 20px;
+}
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+.hero {
+  text-align: center;
+  padding: 3em 1em;
+  background: linear-gradient(135deg, #1C1C1C, #1F8A70);
+  color: white;
+}
+.cta-button {
+  background-color: #C0A060;
+  color: #fff;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+.highlights {
+  display: flex;
+  justify-content: space-around;
+  padding: 2em;
+}
+.card {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  padding: 1em;
+  width: 30%;
+  text-align: center;
+}
+.services, .service {
+  padding: 1em 2em;
+}
+footer {
+  text-align: center;
+  padding: 1em;
+  background: #1C1C1C;
+  color: white;
+  margin-top: 2em;
+}
+form {
+  max-width: 400px;
+  margin: 0 auto;
+}
+input, textarea {
+  width: 100%;
+  padding: 0.5em;
+  margin-bottom: 1em;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+button {
+  background-color: #1F8A70;
+  color: white;
+  border: none;
+  padding: 0.75em 1.5em;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #16624F;
+}
